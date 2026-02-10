@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "baby-log-ai"
+version = "0.1.0"
+description = "Private Telegram baby logging bot with Google Sheets storage"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "python-telegram-bot>=21.0,<22",
+  "google-api-python-client>=2.130.0",
+  "google-auth>=2.29.0",
+  "google-auth-httplib2>=0.2.0",
+  "python-dateutil>=2.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
